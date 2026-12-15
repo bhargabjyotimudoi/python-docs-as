@@ -1,6 +1,3 @@
-# python-docs-as
-Assamese translation initiative for the official Python documentation.
-
 # Assamese Python Documentation
 
 Bringing Python closer to Assamese speakers.
